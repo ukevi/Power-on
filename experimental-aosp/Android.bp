@@ -1,0 +1,18 @@
+android_app {
+    name: "PowerOn",
+    srcs: ["../app/src/main/java/**/*.kt"],
+    resource_dirs: ["../app/src/main/res"],
+    manifest: "AndroidManifest.system.xml",
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    required: ["privapp-permissions-com.aistudio.poweron.xml"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-com.aistudio.poweron.xml",
+    src: "privapp-permissions-com.aistudio.poweron.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

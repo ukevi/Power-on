@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Power On</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_compatibility">Compatibility</string>
+    <string name="nav_integration">Integration</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_power_on_logo">Power On electric crest</string>
+    <string name="cd_power_hero">Power On circuit board hero banner</string>
+    <string name="cd_charger_status">Charger connection indicator</string>
+    <string name="cd_copy_command">Copy command to clipboard</string>
+    <string name="cd_share_report">Share integration report</string>
+</resources>

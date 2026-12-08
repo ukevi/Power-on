@@ -1,0 +1,3 @@
+# Reference init.poweron.rc (Experimental AOSP)
+on charger && property:persist.sys.poweron.auto_boot=1
+    setprop sys.powerctl reboot

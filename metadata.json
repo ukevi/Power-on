@@ -1,0 +1,6 @@
+{
+  "name": "Power On",
+  "description": "Advanced Android system utility for auto power-on on charger detection, hardware/bootloader compatibility inspection, and AOSP/Samsung LPM integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
